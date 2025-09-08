@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+:root {
+  --bg-light: #E6F0FA;
+  --text-dark: #0A1F2D;
+  --accent: #4FA8F8;
+  --accent-hover: #3B8BE3;
+  --card-shadow: rgba(0,0,0,0.1);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  margin: 20px 0 10px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.buttons-container {
+  width: 90%;
+  max-width: 900px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  background-color: var(--accent);
+  color: white;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.palette {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.color-block {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: grab;
+}
+
+.color-block:active {
+  cursor: grabbing;
+  transform: scale(1.03);
+  z-index: 10;
+}
+
+.color-block p {
+  margin: 0 0 12px 0;
+  padding: 6px 12px;
+  background: rgba(10, 31, 45, 0.6);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 4px;
+  color: white;
+}
